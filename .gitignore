@@ -1,0 +1,39 @@
+# 環境設定
+.env
+.env.*
+!.env.example
+
+# Google OAuth credentials
+config/credentials.json
+config/token.json
+
+# 資料庫與記憶資料（個人資料）
+data/memory_v3.db
+data/memory_v3.db-wal
+data/memory_v3.db-shm
+data/fastembed_cache/
+data/memory/USER.md
+data/memory/daily/
+data/memory/topics/
+data/memory/contradiction_report_*.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
